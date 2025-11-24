@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDICO Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo-area">
+        <img src="logo.png" alt="Medico Logo">
+        <h2>MEDICO</h2>
+    </div>
+    <a href="#" onclick="showPage('dashboard')">Dashboard</a>
+    <a href="#" onclick="showPage('courses')">Courses</a>
+    <a href="#" onclick="showPage('results')">Results</a>
+    <a href="#" onclick="showPage('profile')">Profile</a>
+    <a href="#" onclick="showPage('notifications')">Notifications</a>
+</div>
+
+<div class="main" id="content">
+
+    <section id="dashboard" class="page active">
+        <h1>Dashboard</h1>
+        <p>Welcome to your student dashboard.</p>
+    </section>
+
+    <section id="courses" class="page">
+        <h1>Courses</h1>
+        <p>Your enrolled courses will appear here.</p>
+    </section>
+
+    <section id="results" class="page">
+        <h1>Results</h1>
+        <p>Your academic results will appear here.</p>
+    </section>
+
+    <section id="profile" class="page">
+        <h1>Profile</h1>
+        <p>Your profile information.</p>
+    </section>
+
+    <section id="notifications" class="page">
+        <h1>Notifications</h1>
+        <p>Important alerts and messages.</p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
